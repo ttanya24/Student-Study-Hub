@@ -4,6 +4,7 @@ body { max-width: 850px; margin: 32px auto; padding: 0 20px; }
 header, main, footer { background: white; padding: 20px 26px; margin-bottom: 14px; border-radius: 10px; }
 nav a { margin-right: 15px; color: #1662a6; }
 nav a:hover { text-decoration: none; }
-.card { border-left: 4px solid #1662a6; padding: 10px 14px; background: #eef5fc; }
+.card {border-left: 4px solid #1662a6; padding: 15px 20px; background: #eef5fc; border-radius: 8px;}
 footer { font-size: 0.9rem; color: #506078; }
+header {background: #dbeafe; text-align: center;}
 /* Team task: improve one or two visible styles; keep the site readable. */

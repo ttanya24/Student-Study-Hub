@@ -45,13 +45,31 @@ If your repository or GitHub Project board is private, grant the instructor acce
 
 Add URLs for any facts/images/content drawn from other sources. Do not include copyrighted materials without permission.
 
-
-
 \## Future Improvements
 
-
-
 \- Add more study resources.
-
 \- Add a weekly study planner.
+
+## Project Summary
+
+Student Study Hub is a simple website that provides
+study tips and learning resources for students.
+
+## Completed Work
+
+- Updated the Home, About and Contact pages.
+- Improved CSS styling.
+- Created feature branches and pull requests.
+- Resolved a planned merge conflict.
+- Performed Git stash and restore.
+- Completed a hotfix.
+
+## How to Run
+
+Open index.html in a web browser.
+
+## Project Contribution
+
+This project was completed individually with
+the professor's approval.
 
